@@ -14,8 +14,10 @@ Análise de Vulnerabilidades em Linux e Ferramentas de Auditoria
 
 #### Vulnerabilidade 1
 <img width="781" height="74" alt="Captura de ecrã 2026-07-23 111404" src="https://github.com/user-attachments/assets/6b0a4ae4-f6d2-46fc-9b9e-8ce9d68866e7" />
+
 Como resolver? Configurar uma palavra-passe no GRUB para proteger o menu de arranque.
 
 #### Vulnerabilidade 2
 <img width="797" height="72" alt="Captura de ecrã 2026-07-23 111507" src="https://github.com/user-attachments/assets/c6cb951f-60fa-42b9-92fd-6a894396e057" />
+
 Como resover? Instalar e configurar um módulo PAM de qualidade de passwords, como libpam-pwquality.
